@@ -6,4 +6,4 @@ Download the 'Splitter.zip' file.
 
 Extract the contents from the .zip file.
 
-The Python scripts in this GitHub repository must be ran in the same directory as the Splitter directory in order to run.
+The .ipynb Python scripts in this GitHub repository must be ran in the same directory as the Splitter directory in order to run.
