@@ -11,3 +11,6 @@ The .ipynb Python scripts in this GitHub repository must be ran in the same dire
 -------------------------------------------------------------------------------------------------------------------------------------
 
 The .py files require NVIDIA Modulus to run.
+
+
+NOTE TO SELF: Add configs and refer to .py files needed
